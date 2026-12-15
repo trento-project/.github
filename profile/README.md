@@ -13,7 +13,7 @@ Trento is an open-source web application, built by [SUSE](https://www.suse.com),
 | --- | --- | --- | --- |
 | [web](https://github.com/trento-project/web) | [`3.2.1`](https://github.com/trento-project/web/releases/tag/3.2.1) | [`3.2.1`](https://build.opensuse.org/package/show/devel:sap:trento/trento-web) | [`3.2.1+git.201.1797060688.7cefc01e3f`](https://build.opensuse.org/package/show/devel:sap:trento:factory/trento-web) |
 | [wanda](https://github.com/trento-project/wanda) | [`2.2.1`](https://github.com/trento-project/wanda/releases/tag/2.2.1) | [`2.2.1`](https://build.opensuse.org/package/show/devel:sap:trento/trento-wanda) | [`2.2.1+git.18.1796996095.0d8cfc54`](https://build.opensuse.org/package/show/devel:sap:trento:factory/trento-wanda) |
-| [checks](https://github.com/trento-project/checks) | [`1.4.0`](https://github.com/trento-project/checks/releases/tag/1.4.0) | [`1.4.0`](https://build.opensuse.org/package/show/devel:sap:trento/trento-checks) | [`1.4.0+git.5.1796988536.8b7359f`](https://build.opensuse.org/package/show/devel:sap:trento:factory/trento-checks) |
+| [checks](https://github.com/trento-project/checks) | [`1.4.0`](https://github.com/trento-project/checks/releases/tag/1.4.0) | [`1.4.0`](https://build.opensuse.org/package/show/devel:sap:trento/trento-checks) | [`1.4.0+git.6.1797334785.404b409`](https://build.opensuse.org/package/show/devel:sap:trento:factory/trento-checks) |
 | [agent](https://github.com/trento-project/agent) | [`3.2.1`](https://github.com/trento-project/agent/releases/tag/3.2.1) | [`3.2.1`](https://build.opensuse.org/package/show/devel:sap:trento/trento-agent) | [`3.2.1+git.22.1796994490.9e1a111`](https://build.opensuse.org/package/show/devel:sap:trento:factory/trento-agent) |
 | [support](https://github.com/trento-project/support) | [`3.2.1`](https://github.com/trento-project/support/releases/tag/3.2.1) | [`3.2.1`](https://build.opensuse.org/package/show/devel:sap:trento/supportutils-plugin-trento) | [`3.2.1+git.14.1797255502.66ecfa5`](https://build.opensuse.org/package/show/devel:sap:trento:factory/supportutils-plugin-trento) |
 | [mcp-server](https://github.com/trento-project/mcp-server) | [`1.2.0`](https://github.com/trento-project/mcp-server/releases/tag/1.2.0) | [`1.2.0`](https://build.opensuse.org/package/show/devel:sap:trento/mcp-server-trento) | [`1.2.0+git.9.1796648744.6b5df49`](https://build.opensuse.org/package/show/devel:sap:trento:factory/mcp-server-trento) |
@@ -34,6 +34,6 @@ Trento is an open-source web application, built by [SUSE](https://www.suse.com),
 
 Packages reach these products through the `SLES_SAP`, `sle-module-sap-applications` channels.
 
-<sub>Generated from the GitHub, OBS and SCC APIs on 2026-12-14 22:34 UTC. Do not edit by hand.</sub>
+<sub>Generated from the GitHub, OBS and SCC APIs on 2026-12-15 16:47 UTC. Do not edit by hand.</sub>
 
 <!-- END trento-release-status -->
