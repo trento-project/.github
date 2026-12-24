@@ -24,16 +24,16 @@ Trento is an open-source web application, built by [SUSE](https://www.suse.com),
 
 | Package | 16.1 | 16.0 | 15.7 | 15.6 | 15.5 | 15.4 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `trento-web` | `3.2.0` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
-| `trento-wanda` | `2.2.0` | `2.2.0` | `2.2.1` | `2.2.1` | `2.2.1` | `2.2.1` |
+| `trento-web` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
+| `trento-wanda` | `2.2.0` | `2.2.1` | `2.2.1` | `2.2.1` | `2.2.1` | `2.2.1` |
 | `trento-checks` | `1.4.0` | `1.4.0` | `1.4.0` | `1.4.0` | `1.4.0` | `1.4.0` |
-| `trento-agent` | `3.2.0` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
-| `supportutils-plugin-trento` | `3.2.0` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
+| `trento-agent` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
+| `supportutils-plugin-trento` | `3.2.0` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` | `3.2.1` |
 | `mcp-server-trento` | `1.2.0` | `1.2.0` | `1.2.0` | `1.2.0` | `1.2.0` | `1.2.0` |
 | `ansible-trento` | `1.1.0` | `1.1.0` | `1.1.0` | `1.1.0` | `1.1.0` | — |
 
 Packages reach these products through the `SLES_SAP`, `sle-module-sap-applications` channels.
 
-<sub>Generated from the GitHub, OBS and SCC APIs on 2026-12-21 15:12 UTC. Do not edit by hand.</sub>
+<sub>Generated from the GitHub, OBS and SCC APIs on 2026-12-24 16:28 UTC. Do not edit by hand.</sub>
 
 <!-- END trento-release-status -->
